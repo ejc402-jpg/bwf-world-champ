@@ -16,8 +16,10 @@ from rich.table import Table
 from bwf_world_champ.config import (
     DATA_PROCESSED_DIR,
     DATA_RAW_DIR,
+    FIGURES_DIR,
     METRICS_DIR,
     MODELS_DIR,
+    WEB_EXPORT_DIR,
 )
 from bwf_world_champ.data.draws import DRAWS_DIR, BracketDraw
 from bwf_world_champ.data.ingest import ingest_dataverse
@@ -38,6 +40,8 @@ from bwf_world_champ.simulation.bracket import (
     parse_scoring_format,
     simulate_draw_with_bundle,
 )
+from bwf_world_champ.viz.plots import export_all_figures
+from bwf_world_champ.viz.web_export import export_web_simulator_data
 
 app = typer.Typer(
     name="bwf",
@@ -618,6 +622,95 @@ def simulate_bracket(
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(json.dumps(res.to_dict(), indent=2) + "\n", encoding="utf-8")
         console.print(f"Saved simulation JSON to {output}")
+
+
+@app.command("export-viz")
+def export_viz(
+    models_dir: Annotated[
+        Path,
+        typer.Option("--models-dir", help="Directory containing bwf_ms_model_bundle.pkl."),
+    ] = MODELS_DIR,
+    metrics_dir: Annotated[
+        Path,
+        typer.Option("--metrics-dir", help="Directory containing evaluation JSON metrics."),
+    ] = METRICS_DIR,
+    draws_dir: Annotated[
+        Path,
+        typer.Option("--draws-dir", help="Directory containing canonical bracket draw JSONs."),
+    ] = DRAWS_DIR,
+    figures_dir: Annotated[
+        Path,
+        typer.Option("--figures-dir", help="Output directory for PNG & Plotly JSON figures."),
+    ] = FIGURES_DIR,
+    no_png: Annotated[
+        bool,
+        typer.Option("--no-png", help="Skip Kaleido PNG rendering and export Plotly JSON only."),
+    ] = False,
+) -> None:
+    """Export all 4 flagship figures as high-DPI PNG and compact interactive Plotly JSON."""
+    console.print(f"[bold]Exporting publication figures to[/bold] {figures_dir} ...")
+    outputs = export_all_figures(
+        models_dir=models_dir,
+        metrics_dir=metrics_dir,
+        draws_dir=draws_dir,
+        figures_dir=figures_dir,
+        write_png=not no_png,
+    )
+    table = Table(title="Exported Figures Summary")
+    table.add_column("Figure", style="cyan")
+    table.add_column("Format")
+    table.add_column("Path")
+    table.add_column("Size", justify="right")
+    for name, paths in outputs.items():
+        for fmt, path in paths.items():
+            size_kb = path.stat().st_size / 1024.0
+            table.add_row(name, fmt, path.name, f"{size_kb:.1f} KB")
+    console.print(table)
+
+
+@app.command("export-web")
+def export_web(
+    processed_dir: Annotated[
+        Path,
+        typer.Option("--processed-dir", help="Directory containing ms_matches.parquet."),
+    ] = DATA_PROCESSED_DIR,
+    models_dir: Annotated[
+        Path,
+        typer.Option("--models-dir", help="Directory containing bwf_ms_model_bundle.pkl."),
+    ] = MODELS_DIR,
+    draws_dir: Annotated[
+        Path,
+        typer.Option("--draws-dir", help="Directory containing canonical bracket draw JSONs."),
+    ] = DRAWS_DIR,
+    web_export_dir: Annotated[
+        Path,
+        typer.Option("--web-dir", help="Output directory for static Astro web simulator JSON."),
+    ] = WEB_EXPORT_DIR,
+    top_n_active: Annotated[
+        int,
+        typer.Option("--top-n", help="Number of top active 2024-2025 MS players to export."),
+    ] = 150,
+) -> None:
+    """Export compact static JSON payload for client-side Astro Matchup & Bracket Simulator."""
+    console.print(f"[bold]Building static Astro simulator payload in[/bold] {web_export_dir} ...")
+    out_path, payload = export_web_simulator_data(
+        processed_dir=processed_dir,
+        models_dir=models_dir,
+        draws_dir=draws_dir,
+        web_export_dir=web_export_dir,
+        top_n_active=top_n_active,
+    )
+    size_kb = out_path.stat().st_size / 1024.0
+    preset_summary = ", ".join(
+        f"{k} ({v['draw_size']}-draw)" for k, v in payload["preset_draws"].items()
+    )
+    console.print(
+        f"[green]Done.[/green] Wrote {out_path} ({size_kb:.1f} KB) | "
+        f"players={payload['metadata']['n_players']}, "
+        f"h2h_pairs={payload['metadata']['n_h2h_pairs']}, "
+        f"golden_checks={len(payload['golden_checks'])}, "
+        f"presets=({preset_summary})"
+    )
 
 
 if __name__ == "__main__":
