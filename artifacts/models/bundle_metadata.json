@@ -1,0 +1,71 @@
+{
+  "bundle_file": "bwf_ms_model_bundle.pkl",
+  "pre_wc2025_cutoff": "2025-08-24",
+  "n_players_pre_wc2025": 10955,
+  "n_players_latest_2025": 11321,
+  "tier2_params": {
+    "beta": 1.0,
+    "sigma_max": 2.204382128142542,
+    "sigma_min": 0.2506953549704589,
+    "tau_drift": 0.03682630036934957,
+    "alpha_mov": 0.6467337508185831,
+    "tier_prior_scale": 1.9978279104554855,
+    "tier_weight_gamma": -0.49703439677589445,
+    "mov_markov_map": true
+  },
+  "tier3_temperature_2024": 1.032404739468583,
+  "tier3_feature_weights": {
+    "z_skill": {
+      "weight_raw": 0.23597083593172122,
+      "weight_standardized": 0.2500079727762402,
+      "feature_scale": 1.059486744576269
+    },
+    "mu_diff": {
+      "weight_raw": -0.020632142942328804,
+      "weight_standardized": -0.036443927490717405,
+      "feature_scale": 1.7663665666036668
+    },
+    "recent_point_share_diff": {
+      "weight_raw": -0.07724511476781823,
+      "weight_standardized": -0.003810004869321118,
+      "feature_scale": 0.049323570568483875
+    },
+    "h2h_shrunk_diff": {
+      "weight_raw": 0.04036870249605632,
+      "weight_standardized": 0.00635957584812217,
+      "feature_scale": 0.15753728643479306
+    },
+    "fatigue_7d_diff": {
+      "weight_raw": -0.009644325373905511,
+      "weight_standardized": -0.02215036673074942,
+      "feature_scale": 2.2967253666784506
+    },
+    "rest_log_diff": {
+      "weight_raw": -0.01707819098140889,
+      "weight_standardized": -0.03041465691151127,
+      "feature_scale": 1.7809062414526393
+    },
+    "age_diff": {
+      "weight_raw": -0.012119022410783168,
+      "weight_standardized": -0.006419533275350109,
+      "feature_scale": 0.5297071874079701
+    },
+    "home_adv_diff": {
+      "weight_raw": -0.03159890736021058,
+      "weight_standardized": -0.017748314819692357,
+      "feature_scale": 0.5616749534207337
+    }
+  },
+  "tracked_trajectory_players": [
+    "Alex LANIER",
+    "Anders ANTONSEN",
+    "CHEN Long",
+    "Kento MOMOTA",
+    "Kunlavut VITIDSARN",
+    "LEE Chong Wei",
+    "LIN Dan",
+    "SHI Yu Qi",
+    "Victor LAI",
+    "Viktor AXELSEN"
+  ]
+}
