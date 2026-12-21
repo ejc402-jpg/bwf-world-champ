@@ -1,0 +1,1087 @@
+{
+  "draw_id": "wc_2025_ms",
+  "tournament_id": 14522,
+  "name": "World Championships 2025",
+  "tier": "WC",
+  "country": "France",
+  "date": "2025-08-25",
+  "draw_size": 64,
+  "scoring_format": "3x21",
+  "slots": [
+    {
+      "slot_index": 0,
+      "player_id": 5037682,
+      "name": "SHI Yu Qi",
+      "seed": 1,
+      "association": "China",
+      "world_rank": 1.0
+    },
+    {
+      "slot_index": 1,
+      "player_id": 5028258,
+      "name": "Lakshya SEN",
+      "seed": null,
+      "association": "India",
+      "world_rank": 21.0
+    },
+    {
+      "slot_index": 2,
+      "player_id": 5026951,
+      "name": "Julien CARRAGGI",
+      "seed": null,
+      "association": "Belgium",
+      "world_rank": 59.0
+    },
+    {
+      "slot_index": 3,
+      "player_id": 5027844,
+      "name": "LE Duc Phat",
+      "seed": null,
+      "association": "Vietnam",
+      "world_rank": 69.0
+    },
+    {
+      "slot_index": 4,
+      "player_id": 5024817,
+      "name": "Christo POPOV",
+      "seed": 10,
+      "association": "France",
+      "world_rank": 10.0
+    },
+    {
+      "slot_index": 5,
+      "player_id": 5002553,
+      "name": "PUI Pang Fong",
+      "seed": null,
+      "association": "Macau",
+      "world_rank": 126.0
+    },
+    {
+      "slot_index": 6,
+      "player_id": 5045861,
+      "name": "NG Ka Long Angus",
+      "seed": null,
+      "association": "Hong Kong",
+      "world_rank": 22.0
+    },
+    {
+      "slot_index": 7,
+      "player_id": 5012806,
+      "name": "Collins Valentine FILIMON",
+      "seed": null,
+      "association": "Austria",
+      "world_rank": 138.0
+    },
+    {
+      "slot_index": 8,
+      "player_id": 5021254,
+      "name": "WENG Hong Yang",
+      "seed": 16,
+      "association": "China",
+      "world_rank": 16.0
+    },
+    {
+      "slot_index": 9,
+      "player_id": 5006422,
+      "name": "Jack YU",
+      "seed": null,
+      "association": "Australia",
+      "world_rank": 134.0
+    },
+    {
+      "slot_index": 10,
+      "player_id": 5036475,
+      "name": "LEE Chia Hao",
+      "seed": null,
+      "association": "Chinese Taipei",
+      "world_rank": 20.0
+    },
+    {
+      "slot_index": 11,
+      "player_id": 5027928,
+      "name": "Giovanni TOTI",
+      "seed": null,
+      "association": "Italy",
+      "world_rank": 136.0
+    },
+    {
+      "slot_index": 12,
+      "player_id": 5006204,
+      "name": "Alex LANIER",
+      "seed": 7,
+      "association": "France",
+      "world_rank": 7.0
+    },
+    {
+      "slot_index": 13,
+      "player_id": 5008005,
+      "name": "Kantaphon WANGCHAROEN",
+      "seed": null,
+      "association": "Thailand",
+      "world_rank": 46.0
+    },
+    {
+      "slot_index": 14,
+      "player_id": 5008534,
+      "name": "Aria DINATA",
+      "seed": null,
+      "association": "Croatia",
+      "world_rank": 85.0
+    },
+    {
+      "slot_index": 15,
+      "player_id": 5019024,
+      "name": "Dicky Dwi PANGESTU",
+      "seed": null,
+      "association": "Azerbaijan",
+      "world_rank": 93.0
+    },
+    {
+      "slot_index": 16,
+      "player_id": 5006581,
+      "name": "Victor LAI",
+      "seed": null,
+      "association": "Canada",
+      "world_rank": 51.0
+    },
+    {
+      "slot_index": 17,
+      "player_id": 5001650,
+      "name": "Edward LAU",
+      "seed": null,
+      "association": "New Zealand",
+      "world_rank": 135.0
+    },
+    {
+      "slot_index": 18,
+      "player_id": 5020920,
+      "name": "LU Guang Zu",
+      "seed": 11,
+      "association": "China",
+      "world_rank": 11.0
+    },
+    {
+      "slot_index": 19,
+      "player_id": 5016492,
+      "name": "Jia Heng Jason TEH",
+      "seed": null,
+      "association": "Singapore",
+      "world_rank": 24.0
+    },
+    {
+      "slot_index": 20,
+      "player_id": 5031124,
+      "name": "JEON Hyeok Jin",
+      "seed": null,
+      "association": "Korea",
+      "world_rank": 38.0
+    },
+    {
+      "slot_index": 21,
+      "player_id": 5017381,
+      "name": "LEE Zii Jia",
+      "seed": null,
+      "association": "Malaysia",
+      "world_rank": 52.0
+    },
+    {
+      "slot_index": 22,
+      "player_id": 5012986,
+      "name": "Yushi TANAKA",
+      "seed": null,
+      "association": "Japan",
+      "world_rank": 27.0
+    },
+    {
+      "slot_index": 23,
+      "player_id": 5005433,
+      "name": "LI Shi Feng",
+      "seed": 4,
+      "association": "China",
+      "world_rank": 4.0
+    },
+    {
+      "slot_index": 24,
+      "player_id": 5022042,
+      "name": "LOH Kean Yew",
+      "seed": 9,
+      "association": "Singapore",
+      "world_rank": 9.0
+    },
+    {
+      "slot_index": 25,
+      "player_id": 5031764,
+      "name": "Georges Julien PAUL",
+      "seed": null,
+      "association": "Mauritius",
+      "world_rank": null
+    },
+    {
+      "slot_index": 26,
+      "player_id": 5007883,
+      "name": "Kalle KOLJONEN",
+      "seed": null,
+      "association": "Finland",
+      "world_rank": 54.0
+    },
+    {
+      "slot_index": 27,
+      "player_id": 5033200,
+      "name": "Harry HUANG",
+      "seed": null,
+      "association": "England",
+      "world_rank": 65.0
+    },
+    {
+      "slot_index": 28,
+      "player_id": 5034154,
+      "name": "Kodai NARAOKA",
+      "seed": 8,
+      "association": "Japan",
+      "world_rank": 8.0
+    },
+    {
+      "slot_index": 29,
+      "player_id": 5011962,
+      "name": "Dumindu ABEYWICKRAMA",
+      "seed": null,
+      "association": "Sri Lanka",
+      "world_rank": 153.0
+    },
+    {
+      "slot_index": 30,
+      "player_id": 5014373,
+      "name": "Nhat NGUYEN",
+      "seed": null,
+      "association": "Ireland",
+      "world_rank": 30.0
+    },
+    {
+      "slot_index": 31,
+      "player_id": 5033244,
+      "name": "Brian YANG",
+      "seed": null,
+      "association": "Canada",
+      "world_rank": 31.0
+    },
+    {
+      "slot_index": 32,
+      "player_id": 5032471,
+      "name": "Kunlavut VITIDSARN",
+      "seed": 3,
+      "association": "Thailand",
+      "world_rank": 3.0
+    },
+    {
+      "slot_index": 33,
+      "player_id": 5023373,
+      "name": "Uriel Francisco CANJURA ARTIGA",
+      "seed": null,
+      "association": "El Salvador",
+      "world_rank": 171.0
+    },
+    {
+      "slot_index": 34,
+      "player_id": 5002450,
+      "name": "KIM Byung Jae",
+      "seed": null,
+      "association": "Korea",
+      "world_rank": 102.0
+    },
+    {
+      "slot_index": 35,
+      "player_id": 5039459,
+      "name": "Adriano VIALE AGUIRRE",
+      "seed": null,
+      "association": "Peru",
+      "world_rank": 94.0
+    },
+    {
+      "slot_index": 36,
+      "player_id": 5037558,
+      "name": "Alwi FARHAN",
+      "seed": null,
+      "association": "Indonesia",
+      "world_rank": 23.0
+    },
+    {
+      "slot_index": 37,
+      "player_id": 5031941,
+      "name": "NGUYEN Hai Dang",
+      "seed": null,
+      "association": "Vietnam",
+      "world_rank": 57.0
+    },
+    {
+      "slot_index": 38,
+      "player_id": 5013464,
+      "name": "LIN Chun-Yi",
+      "seed": 12,
+      "association": "Chinese Taipei",
+      "world_rank": 12.0
+    },
+    {
+      "slot_index": 39,
+      "player_id": 5033480,
+      "name": "Rasmus GEMKE",
+      "seed": null,
+      "association": "Denmark",
+      "world_rank": 29.0
+    },
+    {
+      "slot_index": 40,
+      "player_id": 5024343,
+      "name": "Jonatan CHRISTIE",
+      "seed": 5,
+      "association": "Indonesia",
+      "world_rank": 5.0
+    },
+    {
+      "slot_index": 41,
+      "player_id": 5043090,
+      "name": "Matthias KICKLITZ",
+      "seed": null,
+      "association": "Germany",
+      "world_rank": 70.0
+    },
+    {
+      "slot_index": 42,
+      "player_id": 5019640,
+      "name": "Ade Resky DWICAHYO",
+      "seed": null,
+      "association": "Azerbaijan",
+      "world_rank": 91.0
+    },
+    {
+      "slot_index": 43,
+      "player_id": 5003993,
+      "name": "Koki WATANABE",
+      "seed": null,
+      "association": "Japan",
+      "world_rank": 19.0
+    },
+    {
+      "slot_index": 44,
+      "player_id": 5006038,
+      "name": "LEE Cheuk Yiu",
+      "seed": 13,
+      "association": "Hong Kong",
+      "world_rank": 13.0
+    },
+    {
+      "slot_index": 45,
+      "player_id": 5019095,
+      "name": "Gustav BJORKLER",
+      "seed": null,
+      "association": "Sweden",
+      "world_rank": 97.0
+    },
+    {
+      "slot_index": 46,
+      "player_id": 5038266,
+      "name": "Fabian ROTH",
+      "seed": null,
+      "association": "Germany",
+      "world_rank": 95.0
+    },
+    {
+      "slot_index": 47,
+      "player_id": 5004646,
+      "name": "Ygor COELHO",
+      "seed": null,
+      "association": "Brazil",
+      "world_rank": null
+    },
+    {
+      "slot_index": 48,
+      "player_id": 5008822,
+      "name": "Anders ANTONSEN",
+      "seed": 2,
+      "association": "Denmark",
+      "world_rank": 2.0
+    },
+    {
+      "slot_index": 49,
+      "player_id": 5013149,
+      "name": "Jonathan MATIAS",
+      "seed": null,
+      "association": "Brazil",
+      "world_rank": 128.0
+    },
+    {
+      "slot_index": 50,
+      "player_id": 5015343,
+      "name": "PRANNOY H. S.",
+      "seed": null,
+      "association": "India",
+      "world_rank": 34.0
+    },
+    {
+      "slot_index": 51,
+      "player_id": 5013940,
+      "name": "Joakim OLDORFF",
+      "seed": null,
+      "association": "Finland",
+      "world_rank": 48.0
+    },
+    {
+      "slot_index": 52,
+      "player_id": 5034535,
+      "name": "Toma Junior POPOV",
+      "seed": 15,
+      "association": "France",
+      "world_rank": 15.0
+    },
+    {
+      "slot_index": 53,
+      "player_id": 5005274,
+      "name": "Anthony Sinisuka GINTING",
+      "seed": null,
+      "association": "Indonesia",
+      "world_rank": 73.0
+    },
+    {
+      "slot_index": 54,
+      "player_id": 5031926,
+      "name": "Viren NETTASINGHE",
+      "seed": null,
+      "association": "Sri Lanka",
+      "world_rank": 76.0
+    },
+    {
+      "slot_index": 55,
+      "player_id": 5042275,
+      "name": "Misha ZILBERMAN",
+      "seed": null,
+      "association": "Israel",
+      "world_rank": 72.0
+    },
+    {
+      "slot_index": 56,
+      "player_id": 5047490,
+      "name": "CHOU Tien Chen",
+      "seed": 6,
+      "association": "Chinese Taipei",
+      "world_rank": 6.0
+    },
+    {
+      "slot_index": 57,
+      "player_id": null,
+      "name": null,
+      "seed": null,
+      "association": null,
+      "world_rank": null
+    },
+    {
+      "slot_index": 58,
+      "player_id": 5001637,
+      "name": "Ethan ROSE",
+      "seed": null,
+      "association": "England",
+      "world_rank": 106.0
+    },
+    {
+      "slot_index": 59,
+      "player_id": 5052055,
+      "name": "Pablo ABIAN",
+      "seed": null,
+      "association": "Spain",
+      "world_rank": 188.0
+    },
+    {
+      "slot_index": 60,
+      "player_id": 5014097,
+      "name": "Kenta NISHIMOTO",
+      "seed": 14,
+      "association": "Japan",
+      "world_rank": 14.0
+    },
+    {
+      "slot_index": 61,
+      "player_id": 5012369,
+      "name": "WANG Tzu Wei",
+      "seed": null,
+      "association": "Chinese Taipei",
+      "world_rank": 28.0
+    },
+    {
+      "slot_index": 62,
+      "player_id": 5014583,
+      "name": "LEONG Jun Hao",
+      "seed": null,
+      "association": "Malaysia",
+      "world_rank": 25.0
+    },
+    {
+      "slot_index": 63,
+      "player_id": 5035545,
+      "name": "Tobias KUENZI",
+      "seed": null,
+      "association": "Switzerland",
+      "world_rank": 148.0
+    }
+  ],
+  "actual_finishes": {
+    "5028258": 0,
+    "5027844": 0,
+    "5002553": 0,
+    "5012806": 0,
+    "5006422": 0,
+    "5027928": 0,
+    "5008005": 0,
+    "5019024": 0,
+    "5001650": 0,
+    "5016492": 0,
+    "5017381": 0,
+    "5005433": 0,
+    "5031764": 0,
+    "5033200": 0,
+    "5011962": 0,
+    "5033244": 0,
+    "5023373": 0,
+    "5039459": 0,
+    "5031941": 0,
+    "5033480": 0,
+    "5043090": 0,
+    "5003993": 0,
+    "5019095": 0,
+    "5004646": 0,
+    "5013149": 0,
+    "5013940": 0,
+    "5005274": 0,
+    "5042275": 0,
+    "5052055": 0,
+    "5012369": 0,
+    "5035545": 0,
+    "5026951": 1,
+    "5045861": 1,
+    "5036475": 1,
+    "5008534": 1,
+    "5020920": 1,
+    "5012986": 1,
+    "5007883": 1,
+    "5014373": 1,
+    "5002450": 1,
+    "5013464": 1,
+    "5019640": 1,
+    "5038266": 1,
+    "5015343": 1,
+    "5031926": 1,
+    "5001637": 1,
+    "5014583": 1,
+    "5024817": 2,
+    "5006204": 2,
+    "5031124": 2,
+    "5034154": 2,
+    "5037558": 2,
+    "5006038": 2,
+    "5034535": 2,
+    "5014097": 2,
+    "5021254": 3,
+    "5022042": 3,
+    "5024343": 3,
+    "5047490": 3,
+    "5006581": 4,
+    "5008822": 4,
+    "5032471": 5,
+    "5037682": 6
+  },
+  "actual_matches": [
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5037682,
+      "loser_id": 5028258,
+      "score": "21-17 / 21-19",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5026951,
+      "loser_id": 5027844,
+      "score": "22-20 / 16-21 / 21-9",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5024817,
+      "loser_id": 5002553,
+      "score": "21-15 / 21-16",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5045861,
+      "loser_id": 5012806,
+      "score": "16-21 / 21-15 / 21-7",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5021254,
+      "loser_id": 5006422,
+      "score": "21-7 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5036475,
+      "loser_id": 5027928,
+      "score": "24-22 / 21-11",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5006204,
+      "loser_id": 5008005,
+      "score": "21-12 / 22-20",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5008534,
+      "loser_id": 5019024,
+      "score": "21-16 / 16-21 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5006581,
+      "loser_id": 5001650,
+      "score": "21-13 / 21-2",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5020920,
+      "loser_id": 5016492,
+      "score": "16-21 / 22-20 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5031124,
+      "loser_id": 5017381,
+      "score": "21-17 / 21-11",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5012986,
+      "loser_id": 5005433,
+      "score": "19-21 / 21-11 / 21-15",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5022042,
+      "loser_id": 5031764,
+      "score": "21-15 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5007883,
+      "loser_id": 5033200,
+      "score": "21-12 / 10-21 / 21-19",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5034154,
+      "loser_id": 5011962,
+      "score": "21-10 / 21-7",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5014373,
+      "loser_id": 5033244,
+      "score": "21-9 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5032471,
+      "loser_id": 5023373,
+      "score": "21-11 / 21-17",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5002450,
+      "loser_id": 5039459,
+      "score": "21-13 / 19-21 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5037558,
+      "loser_id": 5031941,
+      "score": "22-20 / 21-13",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5013464,
+      "loser_id": 5033480,
+      "score": "17-21 / 21-18 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5024343,
+      "loser_id": 5043090,
+      "score": "21-15 / 21-5",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5019640,
+      "loser_id": 5003993,
+      "score": "21-19 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5006038,
+      "loser_id": 5019095,
+      "score": "21-9 / 21-17",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5038266,
+      "loser_id": 5004646,
+      "score": "21-16 / 19-21 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5008822,
+      "loser_id": 5013149,
+      "score": "21-15 / 21-16",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5015343,
+      "loser_id": 5013940,
+      "score": "21-18 / 21-15",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5034535,
+      "loser_id": 5005274,
+      "score": "21-18 / 19-21 / 25-23",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5031926,
+      "loser_id": 5042275,
+      "score": "21-11 / 23-21",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5001637,
+      "loser_id": 5052055,
+      "score": "21-9 / 17-21 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5014097,
+      "loser_id": 5012369,
+      "score": "21-13 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 0,
+      "round_name": "R64",
+      "winner_id": 5014583,
+      "loser_id": 5035545,
+      "score": "21-12 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5037682,
+      "loser_id": 5026951,
+      "score": "21-15 / 21-11",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5024817,
+      "loser_id": 5045861,
+      "score": "21-15 / 21-16",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5021254,
+      "loser_id": 5036475,
+      "score": "21-19 / 21-13",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5006204,
+      "loser_id": 5008534,
+      "score": "21-17 / 21-13",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5006581,
+      "loser_id": 5020920,
+      "score": "13-21 / 21-12 / 21-10",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5031124,
+      "loser_id": 5012986,
+      "score": "21-12 / 21-9",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5022042,
+      "loser_id": 5007883,
+      "score": "21-14 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5034154,
+      "loser_id": 5014373,
+      "score": "21-18 / 21-14",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5032471,
+      "loser_id": 5002450,
+      "score": "21-19 / 21-6",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5037558,
+      "loser_id": 5013464,
+      "score": "21-17 / 22-20",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5024343,
+      "loser_id": 5019640,
+      "score": "21-9 / 21-17",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5006038,
+      "loser_id": 5038266,
+      "score": "21-16 / 23-21",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5008822,
+      "loser_id": 5015343,
+      "score": "21-8 / 17-21 / 23-21",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5034535,
+      "loser_id": 5031926,
+      "score": "21-17 / 21-9",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5047490,
+      "loser_id": 5001637,
+      "score": "21-14 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 1,
+      "round_name": "R32",
+      "winner_id": 5014097,
+      "loser_id": 5014583,
+      "score": "17-21 / 21-13 / 25-23",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5037682,
+      "loser_id": 5024817,
+      "score": "20-22 / 21-13 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5021254,
+      "loser_id": 5006204,
+      "score": "21-18 / 21-12",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5006581,
+      "loser_id": 5031124,
+      "score": "21-17 / 21-13",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5022042,
+      "loser_id": 5034154,
+      "score": "5-21 / 21-19 / 21-19",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5032471,
+      "loser_id": 5037558,
+      "score": "21-18 / 18-21 / 22-20",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5024343,
+      "loser_id": 5006038,
+      "score": "21-19 / 21-9",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5008822,
+      "loser_id": 5034535,
+      "score": "21-6 / 20-22 / 21-19",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 2,
+      "round_name": "R16",
+      "winner_id": 5047490,
+      "loser_id": 5014097,
+      "score": "16-21 / 21-15 / 21-13",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 3,
+      "round_name": "QF",
+      "winner_id": 5037682,
+      "loser_id": 5021254,
+      "score": "21-15 / 7-21 / 21-10",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 3,
+      "round_name": "QF",
+      "winner_id": 5006581,
+      "loser_id": 5022042,
+      "score": "22-20 / 21-18",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 3,
+      "round_name": "QF",
+      "winner_id": 5032471,
+      "loser_id": 5024343,
+      "score": "21-14 / 18-21 / 21-8",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 3,
+      "round_name": "QF",
+      "winner_id": 5008822,
+      "loser_id": 5047490,
+      "score": "21-17 / 23-21",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 4,
+      "round_name": "SF",
+      "winner_id": 5037682,
+      "loser_id": 5006581,
+      "score": "13-21 / 22-20 / 21-16",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 4,
+      "round_name": "SF",
+      "winner_id": 5032471,
+      "loser_id": 5008822,
+      "score": "21-17 / 21-15",
+      "score_format": "BWF21"
+    },
+    {
+      "round_index": 5,
+      "round_name": "Final",
+      "winner_id": 5037682,
+      "loser_id": 5032471,
+      "score": "19-21 / 21-10 / 21-18",
+      "score_format": "BWF21"
+    }
+  ]
+}
