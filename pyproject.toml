@@ -1,0 +1,73 @@
+[project]
+name = "bwf-world-champ"
+version = "0.1.0"
+description = "BWF Men's Singles Probabilistic Rating, Markov Scoring & Knockout Bracket Simulation Engine"
+readme = "README.md"
+authors = [
+    { name = "Eric Cheng", email = "echeng0426@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.29.0",
+    "kaleido>=1.5.2",
+    "numpy>=2.4.6",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pyarrow>=26.0.1",
+    "rich>=15.0.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+bwf = "bwf_world_champ.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["_legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = [
+    "scipy.*",
+    "sklearn.*",
+    "plotly.*",
+    "openpyxl.*",
+    "pandas.*",
+    "pyarrow.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

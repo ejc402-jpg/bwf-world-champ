@@ -1,0 +1,179 @@
+{
+  "raw_counts": {
+    "tournaments": 1847,
+    "players": 19164,
+    "matches_all": 178896,
+    "matches_by_discipline": {
+      "MS": 108590,
+      "WS": 70306
+    }
+  },
+  "leakage_columns_dropped": [
+    "winner_next_elo",
+    "loser_next_elo"
+  ],
+  "ms_filter": {
+    "ms_total": 108590,
+    "score_format_counts": {
+      "BWF21": 101274,
+      "walkover": 3536,
+      "pt11": 1806,
+      "retirement": 1392,
+      "pt15": 579,
+      "unknown": 3
+    },
+    "ms_bwf21_raw": 101274,
+    "dropped_self_matches": 0,
+    "dropped_unmapped_rounds": 0,
+    "dropped_bad_scores": 299,
+    "score_error_breakdown": {
+      "invalid_sets_won_0_3": 68,
+      "invalid_sets_won_3_0": 81,
+      "invalid_bwf21_set_score": 48,
+      "invalid_sets_won_1_2": 33,
+      "invalid_sets_won_0_2": 64,
+      "invalid_sets_won_1_1": 4,
+      "invalid_n_sets_1": 1
+    },
+    "score_error_samples": {
+      "invalid_sets_won_0_3": [
+        "0-21 / 0-21 / 0-21",
+        "0-21 / 0-21 / 0-21",
+        "0-21 / 0-21 / 0-21",
+        "0-21 / 0-21 / 0-21",
+        "0-21 / 0-21 / 0-21"
+      ],
+      "invalid_sets_won_3_0": [
+        "21-0 / 21-0 / 21-0",
+        "21-0 / 21-0 / 21-0",
+        "21-0 / 21-0 / 21-0",
+        "21-0 / 21-0 / 21-0",
+        "21-0 / 21-0 / 21-0"
+      ],
+      "invalid_bwf21_set_score": [
+        "21-17 / 13-2",
+        "21-12 / 19-15",
+        "12-21 / 21-13 / 9-4",
+        "21-10 / 18-10",
+        "25-27 / 18-18 / 21-21"
+      ],
+      "invalid_sets_won_1_2": [
+        "9-21 / 21-9 / 19-21",
+        "14-21 / 21-11 / 15-21",
+        "21-18 / 19-21 / 16-21",
+        "13-21 / 21-19 / 13-21",
+        "21-23 / 22-20 / 14-21"
+      ],
+      "invalid_sets_won_0_2": [
+        "16-21 / 14-21",
+        "19-21 / 14-21",
+        "18-21 / 12-21",
+        "8-21 / 15-21",
+        "13-21 / 10-21"
+      ],
+      "invalid_sets_won_1_1": [
+        "20-22 / 21-10",
+        "21-16 / 19-21",
+        "21-16 / 21-23",
+        "2-21 / 21-14"
+      ],
+      "invalid_n_sets_1": [
+        "21-15"
+      ]
+    },
+    "dropped_missing_tournament_joins": 0,
+    "final_ms_matches": 100975
+  },
+  "rounds": {
+    "observed_ms_bwf21_rounds": {
+      "Round 1": 30979,
+      "Round 2": 18289,
+      "Q-Round 1": 17753,
+      "Q-Round 2": 10212,
+      "Quarter-final": 6964,
+      "Round 3": 4580,
+      "Q-Round 3": 4133,
+      "Semi-final": 3527,
+      "Final": 1763,
+      "Q-Quarter-final": 1499,
+      "Q-Semi-final": 483,
+      "Q-Round 4": 291,
+      "Q-Final": 271,
+      "Group B": 112,
+      "Group A": 106,
+      "Round 4": 94,
+      "Rank": 37,
+      "Group E": 19,
+      "Group D": 18,
+      "Group P": 14,
+      "Group H": 13,
+      "Group G": 13,
+      "Group K": 12,
+      "Group I": 12,
+      "Group M": 12,
+      "Group L": 11,
+      "Group C": 11,
+      "Group N": 10,
+      "Group J": 10,
+      "Group F": 10,
+      "Round 5": 8,
+      "P.O.3/4": 5,
+      "Group O": 3
+    },
+    "unmapped_rounds": {},
+    "rare_rounds_documented": {
+      "Rank": 37,
+      "Round 5": 8,
+      "P.O.3/4": 5
+    }
+  },
+  "joins_and_missingness": {
+    "missing_player_a_metadata": 0,
+    "missing_player_b_metadata": 0,
+    "missing_rank_a_rate": 0.6118742262936371,
+    "missing_rank_b_rate": 0.5752413963852439,
+    "missing_age_a_rate": 0.09545927209705372,
+    "missing_age_b_rate": 0.103045308244615
+  },
+  "symmetry_check": {
+    "y_mean": 0.4815944540727903,
+    "mean_point_share_a": 0.49537624884305026,
+    "all_player_a_lt_player_b": true
+  },
+  "splits": {
+    "all_ms_by_split": {
+      "train": 86588,
+      "test": 7253,
+      "val": 7134
+    },
+    "elite_ms_by_split": {
+      "train": 7498,
+      "val": 1741,
+      "test": 1733
+    },
+    "matches_by_start_year": {
+      "2006": 58,
+      "2007": 4061,
+      "2008": 3911,
+      "2009": 4365,
+      "2010": 4787,
+      "2011": 5506,
+      "2012": 4542,
+      "2013": 5624,
+      "2014": 5124,
+      "2015": 6719,
+      "2016": 5309,
+      "2017": 6529,
+      "2018": 6127,
+      "2019": 7017,
+      "2020": 1035,
+      "2021": 2951,
+      "2022": 5710,
+      "2023": 7213,
+      "2024": 7134,
+      "2025": 7253
+    },
+    "unique_ms_players": 11321,
+    "unique_tournaments": 1806
+  }
+}
