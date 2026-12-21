@@ -41,15 +41,69 @@ LEAKAGE_COLUMNS: tuple[str, ...] = ("winner_next_elo", "loser_next_elo")
 # Chronological Split Boundaries (by tournament.start_date year)
 # ---------------------------------------------------------------------------
 TRAIN_END_YEAR: int = 2023
+INTERNAL_VAL_YEARS: tuple[int, int] = (2022, 2023)
 VAL_YEAR: int = 2024
 TEST_YEAR: int = 2025
+WC_2025_TOURNAMENT_ID: int = 14522
 
 # ---------------------------------------------------------------------------
-# Tournament Tiers
+# Tournament Tiers (Modern & Historical Era Harmonization)
 # ---------------------------------------------------------------------------
 ELITE_LEVELS: frozenset[str] = frozenset(
     {"OG", "WC", "WTF", "S1000", "S750", "S500", "S300", "S100"}
 )
+HISTORICAL_ELITE_LEVELS: frozenset[str] = ELITE_LEVELS | frozenset(
+    {"SSF", "SSP", "SS", "GPG", "GP"}
+)
+
+# Harmonized tier groups spanning 2006-2017 (Super Series / Grand Prix) and
+# 2018-2025 (HSBC BWF World Tour) tournament hierarchies.
+TIER_GROUP: dict[str, str] = {
+    "OG": "majors",
+    "WC": "majors",
+    "WTF": "tour_finals",
+    "SSF": "tour_finals",
+    "S1000": "top_tier",
+    "SSP": "top_tier",
+    "S750": "upper_tier",
+    "S500": "upper_tier",
+    "SS": "upper_tier",
+    "S300": "mid_tier",
+    "GPG": "mid_tier",
+    "S100": "lower_tier",
+    "GP": "lower_tier",
+    "IC": "circuit",
+    "IS": "circuit",
+    "FS": "circuit",
+}
+
+DEFAULT_TIER_GROUP: str = "circuit"
+
+TIER_GROUP_WEIGHTS: dict[str, float] = {
+    "majors": 1.35,
+    "tour_finals": 1.25,
+    "top_tier": 1.20,
+    "upper_tier": 1.10,
+    "mid_tier": 1.00,
+    "lower_tier": 0.90,
+    "circuit": 0.80,
+}
+
+TOURNAMENT_TIER_WEIGHTS: dict[str, float] = {
+    tier: TIER_GROUP_WEIGHTS[group] for tier, group in TIER_GROUP.items()
+}
+
+
+def get_tier_group(ranking_level: str | None) -> str:
+    """Map a BWF ranking_level code to its harmonized tier group with circuit fallback."""
+    if ranking_level is None:
+        return DEFAULT_TIER_GROUP
+    return TIER_GROUP.get(str(ranking_level).strip(), DEFAULT_TIER_GROUP)
+
+
+def get_tier_weight(ranking_level: str | None) -> float:
+    """Return the harmonized tournament weight for a BWF ranking_level code."""
+    return TIER_GROUP_WEIGHTS[get_tier_group(ranking_level)]
 
 # ---------------------------------------------------------------------------
 # Scoring Presets: (target_points, cap_points)

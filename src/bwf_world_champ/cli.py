@@ -12,6 +12,7 @@ from rich.table import Table
 from bwf_world_champ.config import DATA_PROCESSED_DIR, DATA_RAW_DIR, METRICS_DIR
 from bwf_world_champ.data.ingest import ingest_dataverse
 from bwf_world_champ.data.preprocess import run_preprocess
+from bwf_world_champ.models.baselines import run_baselines_benchmark
 
 app = typer.Typer(
     name="bwf",
@@ -88,6 +89,57 @@ def preprocess(
         f"test={splits.get('test', 0):,}) to {processed_dir}"
     )
     console.print(f"Audit written to {metrics_dir / 'preprocess_audit.json'}")
+
+
+@app.command()
+def baselines(
+    processed_dir: Annotated[
+        Path,
+        typer.Option(
+            "--processed-dir",
+            help="Directory containing ms_matches.parquet.",
+        ),
+    ] = DATA_PROCESSED_DIR,
+    metrics_dir: Annotated[
+        Path,
+        typer.Option(
+            "--metrics-dir",
+            help="Directory where baselines_2025.json will be written.",
+        ),
+    ] = METRICS_DIR,
+) -> None:
+    """Run Tier 0 (BWF Rank), Sun & Zhang External Elo, and Tier 1 (Sequential Elo)."""
+    console.print(f"[bold]Running Phase 2 baselines on[/bold] {processed_dir} ...")
+    report = run_baselines_benchmark(
+        processed_dir=processed_dir,
+        metrics_dir=metrics_dir,
+    )
+
+    table = Table(title="2025 Holdout Test Summary (Log-Loss / Brier / Accuracy)")
+    table.add_column("Model", style="cyan")
+    table.add_column("All MS LL", justify="right")
+    table.add_column("All MS Acc", justify="right")
+    table.add_column("Elite MS LL", justify="right")
+    table.add_column("Elite MS Acc", justify="right")
+    table.add_column("WC 2025 LL", justify="right")
+
+    for label, key in (
+        ("Tier 0: BWF Rank", "tier0_bwf_rank"),
+        ("Ext: Sun & Zhang Elo (400)", "external_sun_zhang_elo_standard"),
+        ("Ext: Sun & Zhang Elo (Cal 2024)", "external_sun_zhang_elo_calibrated_2024"),
+        ("Tier 1: Sequential Elo", "tier1_sequential_elo"),
+    ):
+        m = report[key]["metrics"]
+        table.add_row(
+            label,
+            f"{m['test_2025_all']['log_loss']:.4f}",
+            f"{m['test_2025_all']['accuracy']:.3f}",
+            f"{m['test_2025_elite']['log_loss']:.4f}",
+            f"{m['test_2025_elite']['accuracy']:.3f}",
+            f"{m['wc_2025_paris']['log_loss']:.4f}",
+        )
+    console.print(table)
+    console.print(f"Report written to {metrics_dir / 'baselines_2025.json'}")
 
 
 if __name__ == "__main__":
